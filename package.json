@@ -1,0 +1,20 @@
+{
+  "name": "face-tracker",
+  "version": "1.0.0",
+  "description": "",
+  "main": "main.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "electronmon ."
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "electron": "^42.0.0"
+  },
+  "devDependencies": {
+    "electronmon": "^2.0.4"
+  }
+}

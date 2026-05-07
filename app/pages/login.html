@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Login</title>
+
+  <link rel="stylesheet" href="../styles/login.css">
+
+</head>
+
+<body>
+
+  <div class="container">
+
+    <div class="eye">
+      👁️
+    </div>
+
+    <h1>
+      Login To
+      <span>Continue</span>
+    </h1>
+
+    <p>
+      Login to begin your active work session.
+    </p>
+
+    <form class="login-form">
+
+      <input type="email" id="email" name="email" autocomplete="email" placeholder="Email Address">
+
+      <div class="password-wrapper">
+
+        <input type="password" id="password" name="password" autocomplete="current-password" placeholder="Password">
+
+        <span id="togglePassword">
+          👁️
+        </span>
+
+      </div>
+
+      <button type="submit">
+        Login
+      </button>
+
+    </form>
+
+    <div class="bottom-text">
+
+      Don't have an account?
+
+      <span id="signupBtn">
+        Signup
+      </span>
+
+    </div>
+
+  </div>
+  <div id="toast"></div>
+
+
+  <script src="../scripts/login.js"></script>
+
+</body>
+
+</html>
